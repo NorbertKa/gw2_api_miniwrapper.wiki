@@ -1,0 +1,1 @@
+[_urlBuilder](https://github.com/mievstac/gw2_api_miniwrapper/wiki/_urlBuilder)
