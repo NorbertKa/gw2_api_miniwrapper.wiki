@@ -13,6 +13,8 @@ ES 6
 ```javascript
 import gw2Api from 'gw2_api_miniwrapper';
 ```
+[_urlBuilder Wiki](https://github.com/mievstac/gw2_api_miniwrapper/wiki/_urlBuilder)
+
 
 **Examples**
 ```javascript
@@ -65,3 +67,5 @@ gw2Api({
   console.log(error);
 });
 ```
+
+[_urlBuilder Wiki](https://github.com/mievstac/gw2_api_miniwrapper/wiki/_urlBuilder)
