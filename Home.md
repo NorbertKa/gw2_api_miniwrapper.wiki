@@ -60,7 +60,7 @@ gw2Api({
 
 // Get Guild Members
 gw2Api({
-  endpoints: ['guild','<GUILD_ID>','members'] // Read _urlBuilder wiki page to understand how url are generated.
+  endpoints: ['guild','<GUILD_ID>','members'] // Read _urlBuilder wiki page to understand how urls are generated.
 }).then(function(members){
   console.log(members);
 }).catch(function(error){
